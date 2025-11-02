@@ -1,0 +1,141 @@
+🗂️ MongoDB Integration Document for JMD Infinity Links
+
+Website URL: www.jmdil.in
+Database Type: MongoDB
+Admin Database Access URL: https://www.facebook.com/profile.php?id=61577954399212 (temporary communication link shared for coordination purpose)
+
+⸻
+
+🔧 1. Integration Overview
+
+MongoDB will be used as the primary database for storing all dynamic data of the website.
+All incoming enquiries, contact forms, service data, and admin updates will be stored in MongoDB in structured collections.
+Admin can access, review, and manage all data from the MongoDB dashboard.
+
+⸻
+
+🗃️ 2. Database Collections (Tables) Setup
+
+Following collections should be created in the MongoDB database:
+
+1️⃣ enquiries
+
+Stores all form submissions from “Contact Us”, “Get a Quote”, and service pages.
+Fields:
+	•	name (String)
+	•	email (String)
+	•	phone (String)
+	•	subject (String)
+	•	message (String)
+	•	page_source (String – page name where form submitted)
+	•	timestamp (Date)
+
+2️⃣ services
+
+Stores all service information dynamically visible on “Our Services” dropdown and service pages.
+Fields:
+	•	service_title (String)
+	•	description (String – AI-generated content)
+	•	icon_url (String)
+	•	header_image (String)
+	•	status (Boolean)
+	•	created_at (Date)
+
+3️⃣ portfolio
+
+Stores project/portfolio information (Construction, Street Light, CCTV, Solar).
+Fields:
+	•	project_title
+	•	category
+	•	image_url
+	•	short_description
+	•	status
+	•	created_at
+
+4️⃣ contact_info
+
+Stores contact details for dynamic updates in footer, pop-ups, and forms.
+Fields:
+	•	address
+	•	phone_primary
+	•	phone_secondary
+	•	email
+	•	whatsapp_number
+	•	social_links (Object containing Facebook, Instagram, LinkedIn URLs)
+
+⸻
+
+⚙️ 3. Functional Integration Flow
+
+Step 1:
+Whenever a user fills a form on:
+	•	Contact Us
+	•	Get a Quote
+	•	Any Service Page
+
+➡ The data will automatically be inserted into the enquiries collection.
+
+Step 2:
+A confirmation email will be sent to jmdinfinitylinks@gmail.com, and a notification SMS/WhatsApp message will be triggered to +91 7419100032 (enquiry number).
+
+Step 3:
+Admin can view, search, and filter all entries in MongoDB through a secured admin panel or MongoDB Compass.
+
+Step 4:
+All changes made in admin (like updating address, services, or images) will reflect in real-time on the live website.
+
+⸻
+
+🔐 4. Database Configuration Example (Node.js + Express)
+
+import mongoose from "mongoose";
+
+mongoose.connect("mongodb+srv://<username>:<password>@cluster0.mongodb.net/jmdilDB", {
+  useNewUrlParser: true,
+  useUnifiedTopology: true,
+})
+.then(() => console.log("✅ MongoDB Connected Successfully"))
+.catch((err) => console.error("❌ MongoDB Connection Failed:", err));
+
+After successful connection:
+	•	/api/enquiry → POST route for enquiry forms
+	•	/api/services → GET & POST route for service management
+	•	/api/contact → GET route for footer and contact info
+
+⸻
+
+🧰 5. Admin Access
+
+Admin will have:
+	•	Login credentials (username/password based authentication).
+	•	Ability to view all form submissions in real-time.
+	•	Option to export enquiry data in CSV or Excel format.
+	•	Option to edit or add new services dynamically.
+
+⸻
+
+📩 6. Automation & Alerts
+	•	Every enquiry form triggers an auto-email to the admin.
+	•	Optional: Use Twilio API or WhatsApp API to send direct notification messages to enquiry number +91 7419100032.
+	•	The system should also log user IP and submission time for reference.
+
+⸻
+
+📜 7. Security & Backup
+	•	Enable database access only from verified IP addresses.
+	•	Use environment variables (.env) for credentials.
+	•	Weekly auto-backup of MongoDB database on cloud storage (AWS or Google Drive).
+	•	Encrypt user data (especially emails and phone numbers).
+
+⸻
+
+✅ 8. Testing Checklist
+
+Function	Expected Result	Status
+Database connection	Connected successfully	☐
+Enquiry submission	Data saved in enquiries	☐
+Email notification	Sent to jmdinfinitylinks@gmail.com	☐
+WhatsApp notification	Sent to 7419100032	☐
+Services dropdown	Dynamically fetched from services	☐
+Footer details	Auto-loaded from contact_info	☐
+Admin access	Working properly	☐

@@ -1,0 +1,126 @@
+
+🏗️ Website Update Document for JMD Infinity Links
+
+Website URL: www.jmdil.in
+Email: jmdinfinitylinks@gmail.com
+Enquiry Number: +91 7419193002
+Display Number (Footer/Contact/Pop-ups): +91 7419100032
+
+⸻
+
+🔧 1. Website URL and Enquiry Setup
+	•	The entire website URL should be corrected to www.jmdil.in (replace all old or incorrect URLs).
+	•	The enquiry form (Contact Us, Get a Quote, etc.) should send all form details to the email:
+📧 jmdinfinitylinks@gmail.com
+	•	When any form is submitted, details should also go to enquiry number: +91 7419193002.
+	•	All forms (Contact Us, Get a Quote, etc.) should show confirmation “Thank you for contacting JMD Infinity Links – our team will get back to you shortly.”
+
+⸻
+
+🧱 2. Service Section Update
+	•	Wherever “Solar Services” is written, replace it with “Our Services.”
+	•	Under “Our Services” dropdown menu, the following pages must be created and linked:
+	1.	Construction Services
+	2.	CCTV Camera Installation
+	3.	Street Light Installation
+	4.	Solar Power Solutions
+
+Each of these service pages must include:
+	•	AI-written SEO-friendly content (approx. 250–300 words per page).
+	•	One header image relevant to the service.
+	•	One icon per service (new and clean design).
+	•	“Get a Quote” button linked to enquiry form.
+
+⸻
+
+🏠 3. Homepage Update
+	•	Add high-quality solar and construction-related images in the hero section and service blocks.
+	•	Update the main banner with a catchy tagline, e.g.
+“Delivering Energy, Security & Construction Excellence.”
+	•	Add call-to-action buttons:
+	•	Call Now (+91 7419100032)
+	•	WhatsApp Now (+91 7419100032)
+	•	Email Us (jmdinfinitylinks@gmail.com)
+
+⸻
+
+🖼️ 4. Portfolio Section Update
+	•	Rename the existing “Solution Portfolio” to “Our Projects.”
+	•	Replace the existing icons for:
+	•	Construction
+	•	Security
+	•	Street Light
+	•	Solar
+	•	Add descriptive short content for each project category.
+
+⸻
+
+📞 5. Contact Us Page
+	•	Update all contact info as below:
+	•	Address: 1266, Sector 4 Extension, Rohtak - 124001, Haryana
+	•	Phone: +91 7419100032
+	•	Email: jmdinfinitylinks@gmail.com
+	•	Website: www.jmdil.in
+	•	Add a Google Map integration.
+	•	All forms will be submitted to the email and enquiry number above.
+
+⸻
+
+🔔 6. Sidebar & Pop-up Buttons
+
+On all pages, include 3 floating sidebar buttons:
+	1.	📞 Call Us Now → dials +91 7419100032
+	2.	💬 WhatsApp Now → opens WhatsApp chat with +91 7419100032
+	3.	✉️ Email Us → opens email window to jmdinfinitylinks@gmail.com
+
+⸻
+
+📜 7. Footer Section
+
+Footer should include:
+	•	Company details, address, and contact.
+	•	Social media icons (to be linked after you provide URLs).
+	•	“Get a Quote” and “Contact Us” buttons.
+	•	Important Links:
+	•	Home
+	•	Our Services
+	•	About Us
+	•	Contact Us
+	•	Privacy Policy
+	•	Terms & Conditions
+
+⸻
+
+📑 8. Legal Pages
+
+Create two new pages:
+	1.	Privacy Policy — Include details about data protection, cookies, enquiry handling, and user privacy.
+	2.	Terms & Conditions — Cover service usage, liability, and contact protocols.
+
+(Use AI-generated professional content for both pages.)
+
+⸻
+
+🌐 9. Social Media Integration
+
+Once WhatsApp links are shared by you, attach the following in footer and header:
+	•	Facebook
+	•	Instagram
+	•	LinkedIn
+
+⸻
+
+✅ Summary Checklist
+
+Section	Update Required	Status
+Website URL	Replace with www.jmdil.in	☐
+Email ID	Use jmdinfinitylinks@gmail.com	☐
+Contact Number	Replace all with 7419100032	☐
+Service Section	Add 4 service pages	☐
+Images	Add solar & construction images	☐
+Icons	Replace portfolio icons	☐
+Forms	Link to email & enquiry number	☐
+Sidebar Buttons	Add Call, WhatsApp, Email	☐
+Footer	Update info & legal links	☐
+Social Media	Add links (to be shared)	☐
+

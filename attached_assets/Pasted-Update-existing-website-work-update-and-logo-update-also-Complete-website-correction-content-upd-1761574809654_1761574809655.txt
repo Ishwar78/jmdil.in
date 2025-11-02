@@ -1,0 +1,125 @@
+Update existing website work update and logo update also
+
+Complete website correction, content updates, button functionality, image optimization, and MongoDB integration for enquiry management.
+
+complete website all button work hone chaiya 
+
+services sequence mein likhna hai es sequance mein update kar dao and jitna bhi buttom par learn more par par click karna ka baad wo page par jaana chaiya 
+1.Construction Services
+Solar Energy Solutions
+Street Lighting
+Project Management
+CCTV Security Systems
+Maintenance & Support
+
+
+📞 1. Contact Number & Email Update
+	•	Website पर जो भी पुराना नंबर है, उसे पूरी तरह से 7419100032 से replace करना है।
+	•	यह नंबर हर सेक्शन में दिखना चाहिए:
+	•	Header
+	•	Footer
+	•	Contact Us page
+	•	Get a Quote form
+	•	Sidebar (Call / WhatsApp / Email Pop-up)
+	•	All Service pages
+
+📧 Email (as provided):
+	•	यह ईमेल हर enquiry form से जुड़ा रहेगा, ताकि जब भी कोई फॉर्म सबमिट करे, उसका डेटा इसी ईमेल और MongoDB database में जाए।
+
+⸻
+
+🧠 2. MongoDB Database Integration
+
+⸻
+
+🏠 3. Home Page Updates
+
+A	•	Hover पर दिखने वाले बटन (WebOver Project section) —
+🔹 “Learn More” बटन hover के बजाय by default visible रहना चाहिए।
+
+B. Hero Section:
+	•	Hero image को solar energy और construction theme के अनुसार replace किया जाए।
+	•	“Get a Quote”, “Contact Us”, और “WhatsApp Now” बटन working module में हों और सभी forms database से linked हों।
+
+C. Sidebar:
+	•	Sidebar में “Call Us”, “WhatsApp”, और “Email” बटन fix रहें।
+सभी में नंबर 7419100032 रहेगा।
+
+⸻
+
+🏗️ 4. Services Section
+
+A. Drop-down Menu:
+	•	“Solar Services” को बदलकर “Our Services” कर दिया जाए।
+	•	Drop-down में सभी services दिखनी चाहिए:
+	1.	Construction Services
+	2.	CCTV Camera Installation
+	3.	Street Light Installation
+	4.	Solar Panel Setup
+	5.	Maintenance & Support ✅ (newly added)
+	6.	Project Management ✅ (newly added)
+
+B. Service Pages:
+	•	प्रत्येक सर्विस का एक separate dedicated page बनाया जाए।
+	•	सभी पेजों पर “Learn More” बटन working होना चाहिए।
+	•	Content AI द्वारा optimized और SEO-friendly होना चाहिए।
+
+📄 उदाहरण —
+Maintenance & Support Page Content:
+
+We offer professional maintenance and technical support for solar and electrical systems. Our expert team ensures uninterrupted service, regular inspection, and quick fault recovery to maximize performance and durability.
+
+Project Management Page Content:
+
+Our experienced project managers ensure timely completion, cost-effective execution, and smooth coordination of all construction and solar installation projects.
+
+⸻
+
+📷 5. Image & Icon Updates
+	•	Sidebar Image को replace करें (About Us image सही से visible हो)।
+	•	“Learn More About Us” बटन पर क्लिक करने से सीधे About Us Page खुले।
+	•	Construction, Security, Street Light, Solar icons को modern flat icons से replace करें।
+	•	About Us और Home Page दोनों में new optimized solar/construction images लगाई जाएँ।
+
+⸻
+
+🧾 6. Footer & Buttons
+	•	Footer में Contact Information:
+	•	Phone: 7419100032
+	•	Email: [as provided]
+	•	Website: www.jmtil.in
+	•	Social Media Links (to be provided via WhatsApp) को footer में add करें।
+	•	“Get a Quote” बटन पर क्लिक करने से contact form खुले और फॉर्म भरने पर confirmation + WhatsApp redirect हो।
+
+⸻
+
+⚙️ 7. Additional Pages to be Created
+	1.	Privacy Policy
+	2.	Terms & Conditions
+	3.	Refund & Return Policy (optional)
+	4.	Maintenance & Support
+	5.	Project Management
+
+सभी pages का content AI द्वारा बनाया जाएगा और SEO-friendly होगा।
+
+⸻
+
+📊 8. Website Performance & Backend Integration
+	•	सभी forms MongoDB database से linked होंगे।
+	•	Admin को हर नई enquiry पर automatic email और database update मिलेगा।
+	•	Website में सभी pages mobile-responsive और fast-loading होने चाहिए।
+
+⸻
+
+✅ 9. Summary Checklist
+
+Task	Status
+Contact Number Update (7419100032)	🔄 All Pages
+Email Integration	✅ Active
+MongoDB Integration	🔄 To be connected
+Hover Button Default Visible	✅ Done
+Missing Services Added	✅ Maintenance & Support + Project Management
+Learn More Buttons Working	✅ To Verify
+Image Replacement	🔄 Ongoing
+Footer & Social Links	🔄 Pending
+Policy Pages	✅ To Create
